@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StarSeen privacy policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one calm reading column, the app's star and rounded type at the top, a summary card first. */
+:root {
+  --bg: #F3F3F7;
+  --surface: #FFFFFF;
+  --ink: #1C1C21;
+  --muted: #5B5B66;
+  --line: #DEDEE6;
+  --accent: #4F5FB3;
+  --star: #E6E6EC;
+  --star-line: #B9B9C6;
+  --font-display: "Baloo 2", "Nunito Sans", ui-rounded, system-ui, sans-serif;
+  --font-body: "Nunito Sans", ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #111113;
+    --surface: #1C1C1F;
+    --ink: #F4F4F6;
+    --muted: #ADADB5;
+    --line: #34343A;
+    --accent: #A9B4EA;
+    --star: #313135;
+    --star-line: #535357;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111113;
+  --surface: #1C1C1F;
+  --ink: #F4F4F6;
+  --muted: #ADADB5;
+  --line: #34343A;
+  --accent: #A9B4EA;
+  --star: #313135;
+  --star-line: #535357;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.65;
+}
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 40px 20px 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+header { display: flex; flex-direction: column; gap: 6px; }
+.mark { width: 84px; height: 77px; }
+h1, h2 { font-family: var(--font-display); text-wrap: balance; margin: 0; line-height: 1.15; }
+h1 { font-size: 2.5rem; font-weight: 800; }
+h2 { font-size: 1.45rem; font-weight: 800; }
+.when { color: var(--muted); margin: 0; font-size: 0.95rem; }
+section { display: flex; flex-direction: column; gap: 10px; }
+p, ul { margin: 0; }
+ul { padding-left: 1.2rem; display: flex; flex-direction: column; gap: 6px; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.short {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 20px 22px;
+}
+.short h2 { font-size: 1.2rem; }
+strong { font-weight: 700; }
+.mail { font-weight: 700; overflow-wrap: anywhere; }
+footer { color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); padding-top: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg class="mark" viewBox="0 0 120 110" role="img" aria-label="The sleepy star of the Seen app">
+      <path d="M60 8C63 8 65 10 66.5 13L75.5 31.5L96 34.5C102.5 35.5 104 40.5 99.5 45L85 59.5L88.5 80C89.5 86.5 85 89.5 79.5 86.5L60 77L41 86.5C35.5 89.5 31 86 32 80L35.5 59.5L20.5 45C16 40.5 17.5 35.5 24 34.5L44.5 31.5L53.5 13C55 10 57 8 60 8Z" fill="var(--star)" stroke="var(--star-line)" stroke-width="3" stroke-linejoin="round"></path>
+      <path d="M47 50Q51 54 55 50M65 50Q69 54 73 50" fill="none" stroke="var(--muted)" stroke-width="3" stroke-linecap="round"></path>
+      <circle cx="44" cy="58" r="4" fill="#F7B6CE"></circle>
+      <circle cx="76" cy="58" r="4" fill="#F7B6CE"></circle>
+      <path d="M90 14H98L90 23H98M100 2H106L100 9H106" fill="none" stroke="var(--muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+    </svg>
+    <h1>StarSeen privacy policy</h1>
+    <p class="when">Last updated 23 December 2026. StarSeen appears as Seen on your iPhone or iPad.</p>
+  </header>
+
+  <section class="short" aria-labelledby="short">
+    <h2 id="short">The short version</h2>
+    <ul>
+      <li>Seen has no accounts of its own, no ads, no tracking and no analytics.</li>
+      <li>Your library stays on your device and, if you log in, in your own private iCloud. The developer cannot see it.</li>
+      <li>To show posters and episodes, Seen asks two film and anime databases for information about titles. It does not tell them who you are.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="keeps">
+    <h2 id="keeps">What Seen keeps, and where</h2>
+    <p>Seen keeps what you put into it: the shows, anime and movies you add, the episodes you tick, your ratings, the name and profile picture you choose, and your settings such as the theme and your streaming services.</p>
+    <p>All of this is stored <strong>on your device</strong>. If you choose <strong>Log in with iCloud</strong>, a copy is also stored in your private iCloud database, which belongs to your Apple account and is run by Apple. That is how your library appears on your other devices. The developer has no access to your private iCloud database and cannot read anything in it.</p>
+    <p>If you choose <strong>Not now</strong>, nothing is sent to iCloud and your library exists only on that device.</p>
+  </section>
+
+  <section aria-labelledby="leaves">
+    <h2 id="leaves">What leaves your device</h2>
+    <p>Seen has no servers of its own. It talks to these services, and only for the reasons given:</p>
+    <ul>
+      <li><strong>TMDB (The Movie Database).</strong> Seen sends the title you search for and the numbers of the shows and movies in your library, to get posters, seasons, episodes, cast and where to stream them.</li>
+      <li><strong>MyAnimeList.</strong> Seen sends the anime title you search for and the numbers of the anime in your library, to get covers, seasons and genres.</li>
+      <li><strong>Apple iCloud.</strong> Your library, if you are logged in, as described above. Seen also reads a small settings record from its own public iCloud database so the app can reach the two services above.</li>
+    </ul>
+    <p>These requests do not include your name, your Apple account, your profile picture or what you have watched. As with any connection on the internet, each service can see the IP address the request comes from. What they do with it is described in their own policies: <a href="https://www.themoviedb.org/privacy-policy">TMDB</a>, <a href="https://myanimelist.net/about/privacy_policy">MyAnimeList</a> and <a href="https://www.apple.com/legal/privacy/">Apple</a>.</p>
+    <p>When you tap a streaming icon, Seen opens that service's app or website. From there on, that service's own policy applies.</p>
+  </section>
+
+  <section aria-labelledby="never">
+    <h2 id="never">What Seen never does</h2>
+    <ul>
+      <li>It does not sell or share your information with anyone.</li>
+      <li>It does not show ads or use advertising identifiers.</li>
+      <li>It does not track you across apps or websites.</li>
+      <li>It does not read your photos. It only receives the one picture you pick as your profile picture.</li>
+    </ul>
+    <p>If you have agreed in your device settings to share analytics with app developers, Apple gives the developer anonymous crash reports and usage totals. They cannot be linked to you.</p>
+  </section>
+
+  <section aria-labelledby="choices">
+    <h2 id="choices">Your choices</h2>
+    <ul>
+      <li><strong>Stop syncing.</strong> In Seen, open Me and tap Log out. Your library stays on the device and nothing more is sent to iCloud.</li>
+      <li><strong>Delete what is on your device.</strong> Delete the app.</li>
+      <li><strong>Delete what is in iCloud.</strong> Open the Settings app, tap your name, then iCloud, then manage your storage, choose Seen and delete its data.</li>
+    </ul>
+    <p>Because the developer holds none of your information, there is nothing for the developer to export, correct or delete on your behalf. If you live in the EU or the UK, your rights under data protection law still apply, and you can write to the address below with any question.</p>
+  </section>
+
+  <section aria-labelledby="children">
+    <h2 id="children">Children</h2>
+    <p>Seen does not ask for or collect personal information from anyone, including children.</p>
+  </section>
+
+  <section aria-labelledby="changes">
+    <h2 id="changes">Changes to this policy</h2>
+    <p>If the app changes in a way that affects your privacy, this page is updated first and the date at the top changes.</p>
+  </section>
+
+  <section aria-labelledby="help">
+    <h2 id="help">Help and contact</h2>
+    <p>For questions about privacy, a problem with the app or a suggestion, write to:</p>
+    <p class="mail"><a href="mailto:onboard_stunt.7x@icloud.com">onboard_stunt.7x@icloud.com</a></p>
+  </section>
+
+  <footer>
+    <p>StarSeen uses the TMDB API but is not endorsed or certified by TMDB. Anime information comes from MyAnimeList.</p>
+  </footer>
+</main>
+</body>
+</html>
